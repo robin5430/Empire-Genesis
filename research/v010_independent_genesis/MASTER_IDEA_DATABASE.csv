@@ -1,0 +1,237 @@
+id,sector,name,customer,model,min_capital_chf,sidejob,recurring,scalability,founder_fit,moat,demand_prior,exclusion,r2_score,evidence,r2_status
+I001,Unternehmenssoftware,Offerten-/Rapport-App für Kleinhandwerker,Handwerker 1-10 MA,SaaS,300,4,5,4,3,1,3,,70.6,A,BELOW_CUTOFF
+I002,Unternehmenssoftware,Schichtplanung für Gastro-KMU,Gastro,SaaS,300,4,5,4,1,1,3,,65.9,A,BELOW_CUTOFF
+I003,Unternehmenssoftware,Vereinsverwaltung CH,Vereine,SaaS,300,5,5,3,2,2,2,,67.1,A,BELOW_CUTOFF
+I004,Unternehmenssoftware,Montage-/Regieberichte digital für Gebäudetechnik,HLKSE 5-50 MA,SaaS,500,4,5,4,4,2,3,,75.3,A,TOP50
+I005,Unternehmenssoftware,Lehrlingsverwaltung/Bildungsbericht-Tool für Lehrbetriebe,Lehrbetriebe,SaaS,300,5,5,3,4,2,2,,71.8,A,BELOW_CUTOFF
+I006,Unternehmenssoftware,Werkzeug-/Geräteverwaltung mit QR (Prüfpflicht Elektrogeräte),Bau/Handwerk,SaaS,500,4,5,4,4,2,3,,75.3,A,TOP50
+I007,Unternehmenssoftware,Fahrzeugflotten-Kosten für KMU,KMU Flotten,SaaS,300,4,5,3,2,1,3,,65.9,A,BELOW_CUTOFF
+I008,Unternehmenssoftware,"Subunternehmer-Dokumentenprüfung (Bau, Lohnschutz)",Generalunternehmer,SaaS+Service,500,3,5,3,2,2,3,,64.7,A,BELOW_CUTOFF
+I009,Unternehmenssoftware,Garantie-/Mängelmanagement nach Bauabnahme (SIA 118 Fristen),Bauherren/GU,SaaS,500,4,5,3,3,2,3,,70.6,A,BELOW_CUTOFF
+I010,KI-Software,KI-Offertgenerator aus Leistungsverzeichnis (NPK),Gebäudetechnik,SaaS,500,4,5,4,4,2,3,,75.3,A,TOP50
+I011,KI-Software,KI-Protokollführer für Bausitzungen,Bauleiter,SaaS,500,4,5,4,3,1,3,HYPE,70.6,A,EXCLUDED
+I012,KI-Software,KI-Chatbot für Gemeindewebsites,Gemeinden,SaaS,500,3,5,3,2,1,2,HYPE,57.6,A,EXCLUDED
+I013,KI-Software,KI-Ausschreibungsanalyse (simap) für KMU,Bau-KMU,SaaS,300,5,5,4,3,2,3,,76.5,A,TOP50
+I014,KI-Software,KI-Rechnungserfassung für Treuhänder,Treuhand,SaaS,500,4,5,4,2,1,3,,68.2,A,BELOW_CUTOFF
+I015,KI-Software,KI-Normen-Assistent (NIN/SIA) für Elektroplaner,Elektroplaner,SaaS,500,4,5,3,4,1,2,LEGAL,65.9,A,EXCLUDED
+I016,KI-Software,Allgemeine KI-Agentur (Automatisierungen für KMU),KMU,Projekt,0,3,2,2,4,1,3,DEP,57.6,A,EXCLUDED
+I017,KI-Software,KI-Bewerbungsschreiber,Privatpersonen,B2C SaaS,200,5,3,4,2,1,2,HYPE,62.4,A,EXCLUDED
+I018,KI-Software,KI-Übersetzung technischer Dokumentation DE/FR/IT,Hersteller CH,Service+KI,300,4,3,3,3,1,4,,68.2,A,BELOW_CUTOFF
+I019,KI-Software,KI-Prüfung von Revisionsunterlagen auf Vollständigkeit,Bauherren/Betreiber,SaaS,500,4,4,3,4,2,3,,70.6,A,BELOW_CUTOFF
+I020,Industrie,CE-/Maschinenverordnung-2027-Dokumentationsservice,Kleine Maschinenbauer,Service+Templates,500,3,3,3,5,3,4,,74.1,A,TOP50
+I021,Industrie,"Betriebsanleitungs-Erstellung (digital, mehrsprachig)",Maschinenbauer,Service,300,3,3,3,4,2,4,,69.4,A,BELOW_CUTOFF
+I022,Industrie,Ersatzteilkatalog-Digitalisierung (Explosionszeichnungen→Webshop),Maschinenbauer,Service+SaaS,500,4,4,3,4,2,3,,70.6,A,BELOW_CUTOFF
+I023,Industrie,"Industrielle Obsoleszenz-Ersatzteilhandel (SPS, Antriebe)",Industriebetriebe,Handel,3000,4,3,4,5,3,4,,77.6,A,TOP50
+I024,Industrie,Retrofit-Planung alter Steuerungen (S5→S7/TIA),Industrie,Engineering,500,2,2,2,5,2,4,TIME,63.5,A,EXCLUDED
+I025,Industrie,OEE-Monitoring Kit für KMU-Fertiger,Fertiger 10-100 MA,Hardware+SaaS,3000,3,5,4,5,2,3,,71.8,A,BELOW_CUTOFF
+I026,Industrie,Industrie-Wartungsverträge für Kleinsteuerungen,Industrie,Service,500,1,4,2,5,2,3,TIME,60.0,A,EXCLUDED
+I027,Industrie,Prüfmittelverwaltung/Kalibrierfristen,Fertiger,SaaS,300,4,5,3,4,2,3,,72.9,A,TOP50
+I028,Industrie,Lieferantendaten-/Zertifikatsmanagement (RoHS/REACH),Hersteller,SaaS,500,4,5,4,3,2,3,,72.9,A,TOP50
+I029,Automatisierungstechnik,SPS-Freelance-Programmierung,Maschinenbauer,Stundenbasis,0,2,2,1,5,1,4,DEP,58.8,A,EXCLUDED
+I030,Automatisierungstechnik,SPS-Code-Bibliotheken/Templates verkaufen,Automatiker,Digitalprodukt,100,5,2,3,5,2,2,,67.1,A,BELOW_CUTOFF
+I031,Automatisierungstechnik,Schaltschrank-Dokumentation EPLAN-Nachzeichnung,Industrie/Betreiber,Service,500,4,2,3,5,2,3,,68.2,A,BELOW_CUTOFF
+I032,Automatisierungstechnik,Remote-Monitoring für Pumpen/Kleinanlagen (Gemeinden),Gemeinden/WV,HW+SaaS,3000,3,5,3,5,3,3,,71.8,A,BELOW_CUTOFF
+I033,Automatisierungstechnik,Schulungskits SPS für Berufsschulen,Schulen,Produkt,3000,4,2,2,5,2,2,,58.8,A,BELOW_CUTOFF
+I034,Automatisierungstechnik,Gebäudeautomations-Optimierung (Energie-Tuning),Gewerbeliegenschaften,Service,500,2,3,3,4,2,4,TIME,65.9,A,EXCLUDED
+I035,Automatisierungstechnik,"Anlagen-Kennzeichnung/Beschriftung-Service (Labels, BMK)",Industrie/GT,Service,1000,3,2,2,5,1,3,,57.6,A,BELOW_CUTOFF
+I036,Robotik,Cobot-Integration für KMU,Fertiger,Projekt,20000,1,2,3,4,2,3,CAP,45.9,A,EXCLUDED
+I037,Robotik,Mährobotik-Service für Liegenschaften,Verwaltungen,Service,8000,3,4,3,3,1,3,CAP,52.9,A,EXCLUDED
+I038,Robotik,Roboter-Vermietung Events,Events,Miete,30000,3,2,2,2,1,1,CAP,31.8,A,EXCLUDED
+I039,Robotik,Gebrauchtroboter-Handel,Industrie,Handel,20000,3,1,3,4,2,3,CAP,50.6,A,EXCLUDED
+I040,Bauwirtschaft,Bauwerksdokumentation/Revisionsordner-Service (Building Intelligence),GT-Firmen 10-50 MA,Service→SaaS,300,4,2,3,5,2,3,,68.2,A,TOP50_BENCHMARK
+I041,Bauwirtschaft,Ausmass-/Abrechnungsservice für Handwerker,Handwerker,Service,300,3,3,2,3,1,3,DEP,57.6,A,EXCLUDED
+I042,Bauwirtschaft,Baustellen-Fotodokumentation mit Planverknüpfung,Bauleiter,SaaS,300,4,5,4,3,1,3,,70.6,A,BELOW_CUTOFF
+I043,Bauwirtschaft,Baugesuch-Lead-Daten für Zulieferer,Zulieferer/Handwerk,Datenabo,300,5,5,4,3,2,3,,76.5,A,TOP50
+I044,Bauwirtschaft,Bauherrenberatung für Private (Bauherrenvertretung),Private Bauherren,Service,0,2,1,1,2,1,4,LIC,49.4,A,EXCLUDED
+I045,Bauwirtschaft,NPK-Leistungsverzeichnis-Erstellung Outsourcing,Planer,Service,500,3,2,2,3,1,3,,55.3,A,BELOW_CUTOFF
+I046,Bauwirtschaft,Baustellen-Containerlogistik,Bau,Logistik,50000,1,3,2,1,1,3,CAP,34.1,A,EXCLUDED
+I047,Bauwirtschaft,Rückbau-/Materialbörse (Reuse Bauteile),Bau/Rückbau,Marktplatz,500,4,3,3,2,2,2,,58.8,A,BELOW_CUTOFF
+I048,Gebäudetechnik,Digitale Anlageninventarisierung bestehender Gebäude (QR-Tag),Verwaltungen/Eigentümer,Service+SaaS,1000,3,4,3,5,2,3,,67.1,A,BELOW_CUTOFF
+I049,Gebäudetechnik,Wartungsplanung/Prüffristen-SaaS für Liegenschaften (Maintenance Intelligence),Verwaltungen/Eigentümer,SaaS,500,4,5,4,4,2,3,,75.3,A,TOP50
+I050,Gebäudetechnik,Sicherheitsnachweis-(NIV)-Fristenmanager für Eigentümer,Eigentümer/Verwaltungen,SaaS,300,5,5,3,5,2,3,,78.8,A,TOP50
+I051,Gebäudetechnik,Heizungsoptimierung/Hydraulischer Abgleich-Service,MFH-Eigentümer,Service,2000,2,2,2,3,1,4,TIME,54.1,A,EXCLUDED
+I052,Gebäudetechnik,Fernüberwachung Wärmepumpen für Installateure,Installateure,HW+SaaS,3000,3,5,4,5,3,3,,74.1,A,TOP50
+I053,Gebäudetechnik,Legionellen-Prüffristen & Protokoll-Tool,Betreiber,SaaS,300,4,5,3,3,1,2,,63.5,A,BELOW_CUTOFF
+I054,Gebäudetechnik,Technische Produktdaten Gebäudetechnik (ETIM-Content),Hersteller/Grosshandel,Service,500,4,3,3,4,2,3,,68.2,A,TOP50_BENCHMARK
+I055,Gebäudetechnik,Ersatzteilfinder für alte Heizungen,Installateure,Datenplattform,500,4,4,3,4,3,3,,72.9,A,TOP50
+I056,Gebäudetechnik,Smart-Home/KNX-Programmierung,Private,Projekt,500,2,1,1,5,1,3,DEP,51.8,A,EXCLUDED
+I057,Immobilien,STWEG-Selbstverwaltungs-Software,Selbstverwaltete STWEG,SaaS,500,5,5,3,4,3,3,,78.8,A,TOP50
+I058,Immobilien,Nebenkostenabrechnung-Service für Privatvermieter,Privatvermieter 1-20 Whg,Service+SaaS,300,5,5,3,4,2,4,,81.2,A,TOP50
+I059,Immobilien,Vermieter-Software für Kleinvermieter,Privatvermieter,SaaS,500,5,5,3,4,2,3,,76.5,A,TOP50
+I060,Immobilien,Erneuerungsfonds-/Instandsetzungsplanung (Langfrist-Bauteilplanung),STWEG/Eigentümer,SaaS+Service,500,4,4,3,4,3,4,,77.6,A,TOP50
+I061,Immobilien,Wohnungsabnahme/Übergabeprotokoll-App,Verwaltungen,SaaS,300,4,5,3,3,1,3,,68.2,A,BELOW_CUTOFF
+I062,Immobilien,Mietzins-Check (Referenzzinssatz) für Mieter,Mieter,B2C,200,5,2,3,2,1,3,LEGAL,62.4,A,EXCLUDED
+I063,Immobilien,Leerstand-/Zwischennutzung-Vermittlung,Eigentümer,Vermittlung,500,3,2,3,2,1,2,,50.6,A,BELOW_CUTOFF
+I064,Immobilien,Immobilienbewertung für Private (Automatisierte AVM),Private,SaaS,500,5,2,3,3,1,2,,60.0,A,BELOW_CUTOFF
+I065,Immobilien,Hauswart-Dienstleistung,Eigentümer,Service,2000,2,5,2,3,1,4,TIME,61.2,A,EXCLUDED
+I066,Immobilien,Kleinvermieter-Inkasso/Mietkaution,Vermieter,Finanz,50000,3,4,3,2,2,3,CAP,50.6,A,EXCLUDED
+I067,Immobilien,Möblierte Business-Apartments (Rental Arbitrage),Expats,Miete,15000,3,5,3,2,1,4,CAP,57.6,A,EXCLUDED
+I068,Immobilien,Due-Diligence-Paket Gebäudetechnik für MFH-Käufer,Käufer MFH,Service,500,2,1,2,4,2,4,TIME,58.8,A,EXCLUDED
+I069,Immobilien,Energieeffizienz-Sanierungsfahrplan (GEAK Plus),Eigentümer,Service,3000,2,1,2,3,2,4,LIC,54.1,A,EXCLUDED
+I070,Energie,ZEV/vZEV/LEG-Abrechnungsservice für MFH,MFH-Eigentümer/STWEG,Service+SaaS,500,5,5,4,5,3,4,,88.2,A,TOP50
+I071,Energie,PV-Ertragsmonitoring/Alarmservice für Kleinanlagen,PV-Besitzer/Installateure,SaaS,500,5,5,4,5,2,3,,81.2,A,TOP50
+I072,Energie,Lastmanagement E-Laden in MFH (Beratung+Konfig),Verwaltungen,Projekt,1000,3,3,3,5,2,3,,64.7,A,BELOW_CUTOFF
+I073,Energie,Energie-Reporting für KMU (Grossverbraucherartikel),Grossverbraucher,Service,500,3,4,3,4,2,3,,67.1,A,BELOW_CUTOFF
+I074,Energie,Batteriespeicher-Optimierung (dyn. Tarife),Prosumer,SaaS,500,4,5,4,5,2,2,,72.9,A,TOP50
+I075,Energie,Heizungsersatz-Leadgenerierung (Wärmepumpe),Hausbesitzer→Installateure,Leads,500,4,4,4,3,2,4,,75.3,A,TOP50
+I076,Energie,PV-Offertvergleich-Plattform,Hausbesitzer,Leads,500,4,3,4,3,1,3,,65.9,A,BELOW_CUTOFF
+I077,Energie,Förderbeitrags-Antragsservice (Gebäudeprogramm),Hausbesitzer/Installateure,Service,200,4,2,3,3,2,4,,68.2,A,BELOW_CUTOFF
+I078,Energie,Energieberatung KMU (Zielvereinbarung),KMU,Beratung,2000,2,3,2,3,2,3,LIC,54.1,A,EXCLUDED
+I079,Infrastruktur,Gemeinde-Infrastruktur-Zustandserfassung (Werkleitungen),Gemeinden,Service,3000,2,3,2,3,2,3,TIME,54.1,A,EXCLUDED
+I080,Infrastruktur,Ladeinfrastruktur-Betreiberservice für Verwaltungen,Verwaltungen,Service,3000,3,5,3,4,2,3,,67.1,A,BELOW_CUTOFF
+I081,Infrastruktur,Strassenlampen/Beleuchtungs-Kataster,Gemeinden,SaaS,500,3,4,2,3,2,2,,57.6,A,BELOW_CUTOFF
+I082,Infrastruktur,Brunnen-/Wasserversorgungs-Fernwirktechnik,Wasserversorgungen,HW+Service,5000,2,4,2,5,3,3,TIME,61.2,A,EXCLUDED
+I083,Logistik,Kleinlager/Fulfillment für Online-Shops,E-Shops,Service,10000,2,5,3,2,1,3,CAP,49.4,A,EXCLUDED
+I084,Logistik,Kurier-Disposition Software,Kuriere,SaaS,500,4,5,3,2,1,2,,61.2,A,BELOW_CUTOFF
+I085,Logistik,Zollabwicklungs-Hilfe CH-EU für Kleinhändler,E-Shops,Service+SaaS,500,4,4,4,2,2,4,,72.9,A,TOP50
+I086,Logistik,Rücknahme-/Retourenlogistik,Händler,Service,10000,2,4,3,1,1,3,CAP,44.7,A,EXCLUDED
+I087,Transport,Fahrschul-Software,Fahrlehrer,SaaS,500,4,5,2,2,1,2,,58.8,A,BELOW_CUTOFF
+I088,Transport,Umzugs-Vermittlung,Private,Leads,300,4,2,3,1,1,3,,56.5,A,BELOW_CUTOFF
+I089,Transport,LKW-Tachograph-Datenauswertung,Transporteure,SaaS,500,4,5,3,2,2,3,,68.2,A,BELOW_CUTOFF
+I090,Einkauf,Einkaufsgemeinschaft für Kleinhandwerker,Handwerker,Provision,500,3,4,3,3,2,3,,64.7,A,BELOW_CUTOFF
+I091,Einkauf,Preisvergleich Elektromaterial für Installateure,Installateure,SaaS,500,4,4,3,4,1,2,,63.5,A,BELOW_CUTOFF
+I092,Beschaffung,Ausschreibungs-Monitoring (simap) für Nischenbranchen,KMU,Abo,300,5,5,4,3,2,3,,76.5,A,TOP50
+I093,Beschaffung,Angebotsschreiben für öffentliche Ausschreibungen (Bid-Writing),KMU,Service,300,3,2,2,2,1,4,DEP,57.6,A,EXCLUDED
+I094,Beschaffung,Lieferanten-Risikomonitoring,Einkauf,SaaS,500,4,5,4,2,1,3,,68.2,A,BELOW_CUTOFF
+I095,Beschaffung,Sourcing-Agent China→CH für technische Komponenten,KMU,Provision,500,3,3,3,3,1,3,LIAB,60.0,A,EXCLUDED
+I096,Grosshandel,Nischen-Grosshandel Hutschienen-/Automationskomponenten,Integratoren,Handel,5000,3,4,3,5,1,3,,62.4,A,BELOW_CUTOFF
+I097,Grosshandel,Restposten-Aufkauf Elektromaterial,Installateure,Handel,3000,3,2,2,4,1,3,,55.3,A,BELOW_CUTOFF
+I098,Grosshandel,Import-Generalvertretung einer EU-Nischenmarke,Fachhandel,Handel,5000,3,4,3,3,3,3,,62.4,A,BELOW_CUTOFF
+I099,E-Commerce,Shop für Ersatzteile Haushaltsgeräte,Private,E-Com,3000,4,3,3,3,1,3,,61.2,A,BELOW_CUTOFF
+I100,E-Commerce,Dropshipping Lifestyle,Private,E-Com,500,4,2,3,1,1,2,HYPE,51.8,A,EXCLUDED
+I101,E-Commerce,Shop für Werkzeug-Nischen (Prüfgeräte),Elektriker,E-Com,5000,4,3,3,5,1,3,,63.5,A,BELOW_CUTOFF
+I102,E-Commerce,Refurbished Industrie-Laptops/Tablets,KMU,E-Com,5000,4,2,3,3,1,3,,56.5,A,BELOW_CUTOFF
+I103,Eigene Produktmarken,Eigene Schaltschrank-Zubehör-Marke,Integratoren,Produkt,8000,3,3,3,5,2,3,CAP,57.6,A,EXCLUDED
+I104,Eigene Produktmarken,Sensor-Kit für Ferienwohnungen (Feuchte/Leck),Eigentümer,HW+App,5000,4,4,3,5,2,3,,68.2,A,BELOW_CUTOFF
+I105,Eigene Produktmarken,Swiss-Made Werkzeugtaschen für Elektriker,Elektriker,Produkt,8000,4,2,3,3,2,2,CAP,49.4,A,EXCLUDED
+I106,Eigene Produktmarken,3D-Druck-Ersatzteile auf Anfrage,Private/KMU,Produkt,2000,4,2,2,4,1,3,,58.8,A,BELOW_CUTOFF
+I107,Digitale Marktplätze,Marktplatz Gebrauchtmaschinen CH,Industrie,Marktplatz,500,4,3,4,4,2,3,,70.6,A,BELOW_CUTOFF
+I108,Digitale Marktplätze,Marktplatz freie Automatiker/Elektro-Kapazitäten,Integratoren,Marktplatz,500,4,3,4,4,3,3,,72.9,A,TOP50
+I109,Digitale Marktplätze,Lehrstellen-Marktplatz Technik,Lehrbetriebe,Marktplatz,500,4,3,3,4,2,2,,63.5,A,BELOW_CUTOFF
+I110,Digitale Marktplätze,Handwerker-Offertenportal,Private,Marktplatz,500,4,3,4,2,1,3,,63.5,A,BELOW_CUTOFF
+I111,Digitale Marktplätze,Parkplatz-Vermietung MFH,Eigentümer/Mieter,Marktplatz,500,5,4,3,2,1,2,,62.4,A,BELOW_CUTOFF
+I112,Unternehmensdienstleistungen,Virtuelle Assistenz/Backoffice für Handwerker,Handwerker,Service,0,2,4,2,2,1,3,TIME,54.1,A,EXCLUDED
+I113,Unternehmensdienstleistungen,Fakturierung-Outsourcing für Kleinhandwerker,Handwerker,Service,300,3,5,2,3,1,3,,62.4,A,BELOW_CUTOFF
+I114,Unternehmensdienstleistungen,Google-Business-Profile-Pflege für Handwerker,Handwerker,Abo,0,4,5,3,2,1,3,,65.9,A,BELOW_CUTOFF
+I115,Unternehmensdienstleistungen,Website-Abo für Handwerker,Handwerker,Abo,300,4,5,3,3,1,3,,68.2,A,BELOW_CUTOFF
+I116,Unternehmensdienstleistungen,Unternehmensnachfolge-Matching kleine KMU,KMU-Inhaber,Provision,500,3,1,3,2,2,3,,55.3,A,BELOW_CUTOFF
+I117,Unternehmensdienstleistungen,Treuhand für Einzelfirmen,Einzelfirmen,Service,2000,2,5,2,1,2,4,LIC,58.8,A,EXCLUDED
+I118,Technische Dienstleistungen,Thermografie-Inspektionen Schaltschränke,Industrie,Service,8000,2,3,2,5,2,3,CAP,51.8,A,EXCLUDED
+I119,Technische Dienstleistungen,Drohneninspektion PV-Anlagen/Dächer,Eigentümer,Service,5000,2,2,2,3,1,3,TIME,47.1,A,EXCLUDED
+I120,Technische Dienstleistungen,Elektrogeräte-Prüfung (Gerätetest) vor Ort,KMU,Service,3000,1,4,2,4,1,3,TIME,52.9,A,EXCLUDED
+I121,Technische Dienstleistungen,Technische Redaktion as a Service,Hersteller,Service,300,3,3,2,4,1,4,,64.7,A,BELOW_CUTOFF
+I122,Technische Dienstleistungen,Schema-Digitalisierung alter Papierpläne (Elektro),Betreiber/Installateure,Service,300,4,2,3,5,2,3,,68.2,A,BELOW_CUTOFF
+I123,Datenprodukte,Datenbank Gebäudetechnik-Anlagen-Lebensdauern/Ersatzkosten,Verwaltungen/Bewerter,Daten-Abo,300,5,4,3,4,3,3,,76.5,A,TOP50
+I124,Datenprodukte,Handelsregister-Monitoring-Leads (Neugründungen),Dienstleister,Daten-Abo,300,5,5,3,2,1,3,,69.4,A,BELOW_CUTOFF
+I125,Datenprodukte,Baupreisindex-Nischen-Benchmark Gebäudetechnik,Planer/Bauherren,Daten-Abo,300,5,4,3,3,2,2,,67.1,A,BELOW_CUTOFF
+I126,Datenprodukte,Strompreis-/Tarifdaten-API CH (ElCom-Daten),Energie-Startups,API,300,5,5,3,4,2,2,,71.8,A,BELOW_CUTOFF
+I127,Datenprodukte,Datensatz Ersatzteil-Kompatibilitäten Industrie,Händler,Daten,500,5,4,3,5,3,2,,74.1,A,TOP50
+I128,Informationsplattformen,Fachportal Wärmepumpen-Vergleich CH,Hausbesitzer,Werbung/Leads,300,5,4,3,3,2,3,,71.8,A,BELOW_CUTOFF
+I129,Informationsplattformen,Normen-/Vorschriften-Newsletter Gebäudetechnik,Installateure,Abo,100,5,5,3,4,2,2,,71.8,A,BELOW_CUTOFF
+I130,Informationsplattformen,Ratgeberportal Stockwerkeigentum,STWEG-Eigentümer,Werbung/Leads,200,5,4,3,3,2,3,,71.8,A,BELOW_CUTOFF
+I131,Informationsplattformen,Vergleichsportal Hausverwaltungen,Eigentümer,Leads,300,5,3,3,2,2,3,,67.1,A,BELOW_CUTOFF
+I132,Cybersicherheit,OT-Security-Assessment für KMU-Fertiger,Fertiger,Beratung,500,2,2,2,4,2,4,LIC,61.2,A,EXCLUDED
+I133,Cybersicherheit,Phishing-Simulation für KMU,KMU,SaaS,500,4,5,4,2,1,3,,68.2,A,BELOW_CUTOFF
+I134,Cybersicherheit,Backup-as-a-Service für Handwerker,Handwerker,Abo,1000,3,5,3,3,1,3,LIAB,62.4,A,EXCLUDED
+I135,Cybersicherheit,Sicherheits-Check Gebäudeautomation (BACnet offen im Netz),Betreiber,Service,300,3,2,3,4,2,3,LEGAL,62.4,A,EXCLUDED
+I136,Cybersicherheit,Cyber-Readiness für CRA (EU Cyber Resilience Act) bei Geräteherstellern,Hersteller,Beratung+Tool,500,3,3,3,3,2,4,,67.1,A,BELOW_CUTOFF
+I137,Versicherungsnah,Schadendokumentation für Verwaltungen (Wasserschäden),Verwaltungen,SaaS,500,4,4,3,3,2,3,,68.2,A,BELOW_CUTOFF
+I138,Versicherungsnah,Versicherungsvergleich KMU,KMU,Provision,500,3,3,3,1,1,3,LIC,55.3,A,EXCLUDED
+I139,Versicherungsnah,Leckage-Sensor + Versicherungsrabatt-Partnerschaft,Eigentümer,HW+Abo,5000,4,4,3,5,2,3,,68.2,A,BELOW_CUTOFF
+I140,Personalwirtschaft,Temporär-Vermittlung Automatiker/Elektriker,Industrie,Personalverleih,5000,1,4,3,4,2,4,LIC,60.0,A,EXCLUDED
+I141,Personalwirtschaft,Recruiting-Nischenportal Gebäudetechnik-Fachkräfte,GT-Firmen,Jobbörse,500,4,4,3,4,2,4,,75.3,A,TOP50
+I142,Personalwirtschaft,Lehrlingsmarketing für Handwerksbetriebe,Lehrbetriebe,Service,300,3,3,2,3,1,3,,57.6,A,BELOW_CUTOFF
+I143,Personalwirtschaft,Arbeitszeiterfassung Baustelle,Handwerker,SaaS,300,4,5,4,3,1,3,,70.6,A,BELOW_CUTOFF
+I144,Weiterbildung,Prüfungsvorbereitung Automatiker/Elektroinstallateur EFZ (Online),Lernende,B2C/B2B,200,5,3,2,5,2,3,,71.8,A,BELOW_CUTOFF
+I145,Weiterbildung,Vorbereitung Berufsprüfung Elektro-Sicherheitsberater/Projektleiter,Berufsleute,Kurse,300,4,3,2,3,2,4,,68.2,A,BELOW_CUTOFF
+I146,Weiterbildung,SPS/TIA-Portal-Onlinekurs DE,Techniker,Kurse,300,5,2,3,5,2,3,,71.8,A,BELOW_CUTOFF
+I147,Weiterbildung,KI-Schulungen für Handwerksbetriebe,Handwerker,Workshops,0,3,2,2,4,1,3,HYPE,57.6,A,EXCLUDED
+I148,Weiterbildung,Lernplattform für überbetriebliche Kurse (ÜK-Inhalte),Verbände,B2B Lizenz,300,4,4,2,4,3,2,,65.9,A,BELOW_CUTOFF
+I149,Finanztechnologie,Liquiditätsplanung für Handwerker,Handwerker,SaaS,300,4,5,4,2,1,3,,68.2,A,BELOW_CUTOFF
+I150,Finanztechnologie,Factoring-Vermittlung KMU,KMU,Provision,500,3,3,3,1,1,3,LIC,55.3,A,EXCLUDED
+I151,Finanztechnologie,Krypto-Steuerreport CH,Private,SaaS,300,5,2,3,2,1,2,,57.6,A,BELOW_CUTOFF
+I152,Finanztechnologie,Mietzahlungs-Monitoring für Privatvermieter,Vermieter,SaaS,300,5,5,3,3,1,2,,67.1,A,BELOW_CUTOFF
+I153,Nachhaltigkeit,CO2-Bilanz-/ESG-Reporting für KMU-Zulieferer,Zulieferer,SaaS+Service,500,4,4,4,3,1,3,,68.2,A,BELOW_CUTOFF
+I154,Nachhaltigkeit,Netto-Null-Fahrplan für Liegenschaftsportfolios,Eigentümer,Beratung,500,2,2,2,3,2,3,TIME,54.1,A,EXCLUDED
+I155,Nachhaltigkeit,Gebäude-Energie-Monitoring Abo für MFH (Zählerdaten),MFH-Eigentümer,HW+SaaS,2000,4,5,4,5,2,3,,75.3,A,TOP50
+I156,Recycling,Kabel-/Kupferschrott-Sammlung Installateure,Installateure,Handel,5000,2,3,2,3,1,3,TIME,49.4,A,EXCLUDED
+I157,Recycling,PV-Modul-Rücknahme/Second-Life,PV-Besitzer,Handel,10000,2,2,3,3,2,2,CAP,42.4,A,EXCLUDED
+I158,Kreislaufwirtschaft,Refurbish/Resell gebrauchter Wärmepumpen/Komponenten,Installateure,Handel,5000,2,2,2,4,2,2,LIAB,47.1,A,EXCLUDED
+I159,Kreislaufwirtschaft,Reuse-Plattform für Elektro-Restmaterial zwischen Firmen,Installateure,Marktplatz,300,4,3,3,4,2,2,,63.5,A,BELOW_CUTOFF
+I160,Kreislaufwirtschaft,Materialpass/Bauteil-Inventar bei Rückbau,Eigentümer,Service,500,3,2,2,3,2,2,,52.9,A,BELOW_CUTOFF
+I161,Digitale Medien,YouTube-Kanal Automatisierungstechnik DE,Techniker,Werbung/Kurse,300,5,3,3,5,2,2,,69.4,A,BELOW_CUTOFF
+I162,Digitale Medien,Fachpodcast Gebäudetechnik CH,Branche,Sponsoring,300,5,3,2,3,2,2,,62.4,A,BELOW_CUTOFF
+I163,Digitale Medien,Newsletter Immobilienmarkt CH für Kleininvestoren,Kleininvestoren,Abo,100,5,5,3,3,2,2,,69.4,A,BELOW_CUTOFF
+I164,Gaming,Automatisierungs-Lernspiel (SPS-Puzzles),Lernende/Gamer,Game,500,5,2,4,4,2,2,,67.1,A,BELOW_CUTOFF
+I165,Gaming,Indie Factory-Game,Gamer,Game,500,4,1,4,3,2,1,DEM,54.1,A,EXCLUDED
+I166,Gaming,Escape-Room technisch,Private,Location,50000,2,2,1,3,1,3,CAP,37.6,A,EXCLUDED
+I167,Entwicklerwerkzeuge,Git/CI für SPS-Projekte (Diff für TIA),Automatisierer,SaaS,500,4,5,4,5,3,3,,80.0,A,TOP50
+I168,Entwicklerwerkzeuge,OPC-UA/Modbus-Test-Tool,Integratoren,Lizenz,300,5,4,3,5,2,2,,71.8,A,BELOW_CUTOFF
+I169,Entwicklerwerkzeuge,Code-Review KI für SPS-Code (IEC 61131),Automatisierer,SaaS,500,4,5,4,5,2,2,,72.9,A,TOP50
+I170,Entwicklerwerkzeuge,"Swiss-API-Toolkit (QR-Rechnung, eBill)",Entwickler,API,300,5,5,3,3,1,2,,67.1,A,BELOW_CUTOFF
+I171,Technische Handelsvermittlung,Handelsagent für ausländische Automationshersteller in CH,Hersteller EU,Provision,500,2,4,3,4,2,3,TIME,63.5,A,EXCLUDED
+I172,Technische Handelsvermittlung,Vermittlung Überschussbestände Industrie↔Broker,Industrie,Provision,300,4,2,3,4,2,3,,65.9,A,BELOW_CUTOFF
+I173,Technische Handelsvermittlung,Ersatzteil-Beschaffungsservice (Sourcing-Desk) für Betriebe,Instandhaltung,Service+Marge,1000,4,3,3,5,2,4,,72.9,A,TOP50
+I174,Klassisch,Hauswartung/Unterhalt Abo (mit Subunternehmern),Kleinvermieter,Service,3000,2,5,3,3,2,4,TIME,65.9,A,EXCLUDED
+I175,Klassisch,Reinigungsfirma (Unterhaltsreinigung),Gewerbe,Service,3000,2,5,3,1,1,4,TIME,58.8,A,EXCLUDED
+I176,Klassisch,Waschsalon/Automaten,Private,Automaten,50000,4,5,2,2,1,3,CAP,51.8,A,EXCLUDED
+I177,Klassisch,Schlüsselservice/Schliessanlagen-Verwaltung,Verwaltungen,Service+SaaS,2000,3,4,2,3,2,3,,60.0,A,BELOW_CUTOFF
+I178,Klassisch,Kaminfeger/Prüfdienste,Eigentümer,Service,10000,1,5,2,2,3,4,LIC,52.9,A,EXCLUDED
+I179,Klassisch,Schliessfach-/Paketboxen MFH,Eigentümer,HW+Abo,20000,4,5,3,4,2,2,CAP,58.8,A,EXCLUDED
+I180,Klassisch,Aktenvernichtung/Archiv-Digitalisierung,KMU,Service,8000,2,3,2,2,1,3,CAP,42.4,A,EXCLUDED
+I181,Klassisch,Übernahme eines kleinen Handwerksbetriebs (ETA),—,Übernahme,200000,1,5,3,4,3,4,CAP,57.6,A,EXCLUDED
+I182,Klassisch,Kauf profitabler Websites/Micro-SaaS,—,Übernahme,20000,4,4,3,3,2,3,CAP,58.8,A,EXCLUDED
+I183,Landwirtschaft,Stall-/Melkroboter-Fernüberwachung Alarmservice,Landwirte,HW+SaaS,3000,3,5,3,5,2,3,,69.4,A,BELOW_CUTOFF
+I184,Landwirtschaft,Landmaschinen-Ersatzteilhandel online,Landwirte,E-Com,5000,4,3,3,4,1,3,,61.2,A,BELOW_CUTOFF
+I185,Landwirtschaft,Agri-PV/Hof-ZEV Abrechnung,Landwirte,Service,500,4,5,3,5,2,3,,75.3,A,TOP50
+I186,Tourismus,"Ferienwohnungs-Fernwartung (Smart Lock, Heizung)",Ferienwohnungsbesitzer,HW+Abo,3000,4,5,3,5,2,3,,72.9,A,TOP50
+I187,Tourismus,Channel-Management für kleine Hotels,Hotels,SaaS,500,3,5,3,2,1,3,,62.4,A,BELOW_CUTOFF
+I188,Öffentliche Hand,Gemeinde-Immobilien Instandhaltungsplanung,Gemeinden,SaaS+Service,500,3,4,3,4,3,3,,69.4,A,BELOW_CUTOFF
+I189,Öffentliche Hand,Schulhaus-Technik-Inventar & Störungsmeldung,Gemeinden/Schulen,SaaS,500,3,5,3,4,2,3,,69.4,A,BELOW_CUTOFF
+I190,Rechtstech,Vertragsfristen-Management für KMU,KMU,SaaS,300,5,5,4,2,1,3,,71.8,A,BELOW_CUTOFF
+I191,Rechtstech,Werkvertrags-/SIA-118-Vorlagen-Generator für Handwerker,Handwerker,SaaS,300,5,4,3,3,1,2,LEGAL,64.7,A,EXCLUDED
+I192,Gesundheit nicht-reguliert,Medizintechnik-Geräteinventar & Prüffristen (Arztpraxen),Arztpraxen,SaaS,500,4,5,3,3,2,3,,70.6,A,BELOW_CUTOFF
+I193,Gesundheit nicht-reguliert,Pflegeheim-Haustechnik-Wartungsservice,Heime,Service,500,2,4,2,4,2,3,TIME,61.2,A,EXCLUDED
+I194,Events,Mietservice Event-Strom/Verteiler,Events,Miete,15000,3,2,2,5,1,3,CAP,50.6,A,EXCLUDED
+I195,Food,Kantinen-Automaten in Gewerbezonen,Gewerbe,Automaten,20000,3,5,2,2,1,3,CAP,50.6,A,EXCLUDED
+I196,Mobilität,E-Auto-Ladestationen-Wartung (Service-Abo),Betreiber,Service,2000,2,5,3,5,2,3,TIME,65.9,A,EXCLUDED
+I197,Mobilität,Ladekarten-Abrechnung MFH (Mieter laden),Verwaltungen,SaaS,500,5,5,4,5,2,3,,81.2,A,TOP50
+I198,Immobilien,Mieterwechsel-Koordination (Abnahme+Handwerker),Verwaltungen,Service,300,1,4,2,3,1,3,TIME,52.9,A,EXCLUDED
+I199,Immobilien,Anlagekennzeichnung+Inventar als Basis für Verkaufs-Due-Diligence,Eigentümer,Service,500,3,1,2,4,2,3,,57.6,A,BELOW_CUTOFF
+I200,Gebäudetechnik,Betriebsoptimierung-Reports aus Gebäudeleittechnik-Daten,Gewerbe-Eigentümer,SaaS,1000,4,5,4,5,3,3,,77.6,A,TOP50
+I201,Gebäudetechnik,Störungs-Pikett-Vermittlung für Kleininstallateure,Installateure,Plattform,500,1,4,3,3,1,3,TIME,55.3,A,EXCLUDED
+I202,Industrie,Schaltschrankbau-Kalkulations-Tool,Schaltanlagenbauer,SaaS,500,4,5,3,5,2,3,,75.3,A,TOP50
+I203,Industrie,Stücklisten-Abgleich & Bestelloptimierung (BOM),Schaltanlagenbauer,SaaS,500,4,5,3,5,2,3,,75.3,A,TOP50
+I204,Industrie,Maschinen-Ersatzteil-Webshop als White-Label für OEMs,Maschinenbauer,SaaS,500,4,5,4,4,2,3,,75.3,A,TOP50
+I205,KI-Software,KI-Datenblatt-Extraktion → strukturierte Produktdaten (ETIM),Grosshandel/Hersteller,SaaS,500,4,4,4,4,2,3,,72.9,A,TOP50
+I206,Datenprodukte,Produktdaten-Qualitätsscore für Händlerkataloge,Grosshandel,SaaS,300,4,4,3,4,2,2,,65.9,A,BELOW_CUTOFF
+I207,Unternehmenssoftware,Service-/Wartungsvertragsverwaltung für Kleininstallateure,Installateure 1-20 MA,SaaS,500,4,5,4,5,2,3,,77.6,A,TOP50
+I208,Unternehmenssoftware,Abo-Service-Management für Wärmepumpen-Installateure,Installateure,SaaS,500,4,5,4,5,3,3,,80.0,A,TOP50
+I209,Immobilien,Digitales Gebäudedossier für Eigentümer (Kauf/Verkauf),Private Eigentümer,SaaS,500,5,4,3,4,2,2,,69.4,A,BELOW_CUTOFF
+I210,Energie,Messdienstleister ZEV (Zähler-Installation+Ablesung),ZEV,Service,5000,2,5,3,4,2,3,LIC,61.2,A,EXCLUDED
+I211,Energie,Wärmeverbund-/Kleinnetz-Abrechnung (Wärme-ZEV),Kleinwärmeverbünde,Service+SaaS,500,4,5,3,5,3,3,,77.6,A,TOP50
+I212,Energie,Dynamische-Tarif-Steuerung Boiler/WP (Smart-Grid-Ready),Eigentümer,HW+App,3000,4,4,4,5,2,2,,68.2,A,BELOW_CUTOFF
+I213,Weiterbildung,Weiterbildungs-Compliance-Tracker (NIV-Fachkundigkeit),Elektrofirmen,SaaS,300,5,5,2,4,2,2,,69.4,A,BELOW_CUTOFF
+I214,Unternehmensdienstleistungen,Ausschreibungs-Unterlagen-Aufbereitung für GT-Subunternehmer,GT-Firmen,Service,300,3,3,2,4,1,3,,60.0,A,BELOW_CUTOFF
+I215,Bauwirtschaft,Abnahme-/Mängelliste-App für Gebäudetechnik-Inbetriebnahmen,GT-Firmen,SaaS,300,4,5,3,5,2,3,,75.3,A,TOP50
+I216,Bauwirtschaft,Inbetriebnahme-Protokolle digital (Integrale Tests),GT-Planer,SaaS,300,4,5,3,5,2,3,,75.3,A,TOP50
+I217,Gebäudetechnik,Kältemittel-Logbuch/Dichtheitsprüffristen (ChemRRV),Kältefirmen/Betreiber,SaaS,300,4,5,3,4,2,3,,72.9,A,TOP50
+I218,Gebäudetechnik,Brandschutz-Kontrollfristen & Mängeltracking (VKF),Verwaltungen,SaaS,300,4,5,3,3,2,3,,70.6,A,BELOW_CUTOFF
+I219,Immobilien,Benchmark Nebenkosten pro m² (Datenprodukt),Verwaltungen/Mieter,Daten,300,5,3,3,3,2,2,,64.7,A,BELOW_CUTOFF
+I220,Immobilien,Kleinvermieter-Verband/Community mit Vorlagen (Mitgliedschaft),Privatvermieter,Mitgliedschaft,300,5,5,3,3,3,3,,76.5,A,TOP50
+I221,Unternehmenssoftware,Planarchiv-Digitalisierung für Gemeinden/Bauämter,Gemeinden,Service,1000,3,2,2,3,2,3,,55.3,A,BELOW_CUTOFF
+I222,Industrie,Digitaler Zwilling light für Retrofit-Angebote,Maschinenbauer,Service,500,3,2,2,4,2,2,,55.3,A,BELOW_CUTOFF
+I223,Automatisierungstechnik,Fernwartungs-Gateway-Service (sichere Remote-Zugänge),Maschinenbauer,SaaS,1000,4,5,4,5,2,3,LIAB,75.3,A,EXCLUDED
+I224,E-Commerce,Online-Shop für Ersatzteile Wärmepumpen/Heizungen (B2C+B2B),Installateure/Private,E-Com,5000,4,3,3,4,2,3,,63.5,A,BELOW_CUTOFF
+I225,Datenprodukte,Gebäudetechnik-Typenschild-Datenbank (Baujahr→Ersatz),Bewerter/Verwaltungen,Daten,300,5,4,3,4,3,2,,71.8,A,BELOW_CUTOFF
+I226,KI-Software,Wartungsprotokoll-Scan→Anlagenhistorie (OCR),Verwaltungen,SaaS,500,4,5,3,4,2,3,,72.9,A,TOP50
+I227,Weiterbildung,Gemeinsames Lernnetzwerk Hauswarte (Kurse Haustechnik),Hauswarte,Kurse,300,4,3,2,4,2,3,,65.9,A,BELOW_CUTOFF
+I228,Digitale Marktplätze,Marktplatz Wartungsverträge (Eigentümer↔Installateure),Eigentümer/Installateure,Marktplatz,500,4,4,4,4,3,3,,75.3,A,TOP50
+I229,Unternehmensdienstleistungen,Kundenservice-Outsourcing Wartungsplanung für Installateure,Installateure,Service,300,2,5,3,4,2,3,TIME,65.9,A,EXCLUDED
+I230,Immobilien,Immobilien-Datenraum für Verkäufer MFH,Verkäufer/Makler,SaaS,300,5,2,3,3,1,2,,60.0,A,BELOW_CUTOFF
+I231,Klassisch,Velo-/E-Bike-Abstellanlagen-Planung MFH,Eigentümer,Service,500,3,1,2,2,1,2,,45.9,A,BELOW_CUTOFF
+I232,Energie,Fernwärme-Anschluss-Beratung für STWEG,STWEG,Service,300,3,1,2,3,1,3,,52.9,A,BELOW_CUTOFF
+I233,Industrie,Druckluft-Leckage-Ortung als Service,Fertiger,Service,3000,2,2,2,4,1,4,TIME,56.5,A,EXCLUDED
+I234,Industrie,Energiemonitoring-Kits für Werkstätten (Modbus-Zähler),Gewerbe,HW+SaaS,2000,4,5,3,5,2,3,,72.9,A,TOP50
+I235,Gebäudetechnik,Mieter-Störungsmeldung → Handwerker-Routing für Kleinvermieter,Kleinvermieter,SaaS,300,5,5,3,4,2,3,,76.5,A,TOP50
+I236,Unternehmenssoftware,Rapport-zu-Rechnung Bexio-Integration für Elektriker,Elektriker,SaaS,300,4,5,3,4,2,3,,72.9,A,BELOW_CUTOFF

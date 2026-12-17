@@ -1,0 +1,185 @@
+id,name,round,reason_code,reason,r2_score
+I011,KI-Protokollführer für Bausitzungen,R2,HYPE,"Kurzfristiger Hype, keine Differenzierung",70.6
+I012,KI-Chatbot für Gemeindewebsites,R2,HYPE,"Kurzfristiger Hype, keine Differenzierung",57.6
+I015,KI-Normen-Assistent (NIN/SIA) für Elektroplaner,R2,LEGAL,Rechtlich heikel,65.9
+I016,Allgemeine KI-Agentur (Automatisierungen für KMU),R2,DEP,"Dauerhaft gründerabhängig (Stundenverkauf), kein Unternehmenswert",57.6
+I017,KI-Bewerbungsschreiber,R2,HYPE,"Kurzfristiger Hype, keine Differenzierung",62.4
+I024,Retrofit-Planung alter Steuerungen (S5→S7/TIA),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),63.5
+I026,Industrie-Wartungsverträge für Kleinsteuerungen,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),60.0
+I029,SPS-Freelance-Programmierung,R2,DEP,"Dauerhaft gründerabhängig (Stundenverkauf), kein Unternehmenswert",58.8
+I034,Gebäudeautomations-Optimierung (Energie-Tuning),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),65.9
+I036,Cobot-Integration für KMU,R2,CAP,>5'000 CHF Pflichtkapital,45.9
+I037,Mährobotik-Service für Liegenschaften,R2,CAP,>5'000 CHF Pflichtkapital,52.9
+I038,Roboter-Vermietung Events,R2,CAP,>5'000 CHF Pflichtkapital,31.8
+I039,Gebrauchtroboter-Handel,R2,CAP,>5'000 CHF Pflichtkapital,50.6
+I041,Ausmass-/Abrechnungsservice für Handwerker,R2,DEP,"Dauerhaft gründerabhängig (Stundenverkauf), kein Unternehmenswert",57.6
+I044,Bauherrenberatung für Private (Bauherrenvertretung),R2,LIC,Bewilligung/Qualifikation fehlt,49.4
+I046,Baustellen-Containerlogistik,R2,CAP,>5'000 CHF Pflichtkapital,34.1
+I051,Heizungsoptimierung/Hydraulischer Abgleich-Service,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),54.1
+I056,Smart-Home/KNX-Programmierung,R2,DEP,"Dauerhaft gründerabhängig (Stundenverkauf), kein Unternehmenswert",51.8
+I062,Mietzins-Check (Referenzzinssatz) für Mieter,R2,LEGAL,Rechtlich heikel,62.4
+I065,Hauswart-Dienstleistung,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),61.2
+I066,Kleinvermieter-Inkasso/Mietkaution,R2,CAP,>5'000 CHF Pflichtkapital,50.6
+I067,Möblierte Business-Apartments (Rental Arbitrage),R2,CAP,>5'000 CHF Pflichtkapital,57.6
+I068,Due-Diligence-Paket Gebäudetechnik für MFH-Käufer,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),58.8
+I069,Energieeffizienz-Sanierungsfahrplan (GEAK Plus),R2,LIC,Bewilligung/Qualifikation fehlt,54.1
+I078,Energieberatung KMU (Zielvereinbarung),R2,LIC,Bewilligung/Qualifikation fehlt,54.1
+I079,Gemeinde-Infrastruktur-Zustandserfassung (Werkleitungen),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),54.1
+I082,Brunnen-/Wasserversorgungs-Fernwirktechnik,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),61.2
+I083,Kleinlager/Fulfillment für Online-Shops,R2,CAP,>5'000 CHF Pflichtkapital,49.4
+I086,Rücknahme-/Retourenlogistik,R2,CAP,>5'000 CHF Pflichtkapital,44.7
+I093,Angebotsschreiben für öffentliche Ausschreibungen (Bid-Writing),R2,DEP,"Dauerhaft gründerabhängig (Stundenverkauf), kein Unternehmenswert",57.6
+I095,Sourcing-Agent China→CH für technische Komponenten,R2,LIAB,Unbeherrschbare Haftung,60.0
+I100,Dropshipping Lifestyle,R2,HYPE,"Kurzfristiger Hype, keine Differenzierung",51.8
+I103,Eigene Schaltschrank-Zubehör-Marke,R2,CAP,>5'000 CHF Pflichtkapital,57.6
+I105,Swiss-Made Werkzeugtaschen für Elektriker,R2,CAP,>5'000 CHF Pflichtkapital,49.4
+I112,Virtuelle Assistenz/Backoffice für Handwerker,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),54.1
+I117,Treuhand für Einzelfirmen,R2,LIC,Bewilligung/Qualifikation fehlt,58.8
+I118,Thermografie-Inspektionen Schaltschränke,R2,CAP,>5'000 CHF Pflichtkapital,51.8
+I119,Drohneninspektion PV-Anlagen/Dächer,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),47.1
+I120,Elektrogeräte-Prüfung (Gerätetest) vor Ort,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),52.9
+I132,OT-Security-Assessment für KMU-Fertiger,R2,LIC,Bewilligung/Qualifikation fehlt,61.2
+I134,Backup-as-a-Service für Handwerker,R2,LIAB,Unbeherrschbare Haftung,62.4
+I135,Sicherheits-Check Gebäudeautomation (BACnet offen im Netz),R2,LEGAL,Rechtlich heikel,62.4
+I138,Versicherungsvergleich KMU,R2,LIC,Bewilligung/Qualifikation fehlt,55.3
+I140,Temporär-Vermittlung Automatiker/Elektriker,R2,LIC,Bewilligung/Qualifikation fehlt,60.0
+I147,KI-Schulungen für Handwerksbetriebe,R2,HYPE,"Kurzfristiger Hype, keine Differenzierung",57.6
+I150,Factoring-Vermittlung KMU,R2,LIC,Bewilligung/Qualifikation fehlt,55.3
+I154,Netto-Null-Fahrplan für Liegenschaftsportfolios,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),54.1
+I156,Kabel-/Kupferschrott-Sammlung Installateure,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),49.4
+I157,PV-Modul-Rücknahme/Second-Life,R2,CAP,>5'000 CHF Pflichtkapital,42.4
+I158,Refurbish/Resell gebrauchter Wärmepumpen/Komponenten,R2,LIAB,Unbeherrschbare Haftung,47.1
+I165,Indie Factory-Game,R2,DEM,Keine plausible zahlende Nachfrage,54.1
+I166,Escape-Room technisch,R2,CAP,>5'000 CHF Pflichtkapital,37.6
+I171,Handelsagent für ausländische Automationshersteller in CH,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),63.5
+I174,Hauswartung/Unterhalt Abo (mit Subunternehmern),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),65.9
+I175,Reinigungsfirma (Unterhaltsreinigung),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),58.8
+I176,Waschsalon/Automaten,R2,CAP,>5'000 CHF Pflichtkapital,51.8
+I178,Kaminfeger/Prüfdienste,R2,LIC,Bewilligung/Qualifikation fehlt,52.9
+I179,Schliessfach-/Paketboxen MFH,R2,CAP,>5'000 CHF Pflichtkapital,58.8
+I180,Aktenvernichtung/Archiv-Digitalisierung,R2,CAP,>5'000 CHF Pflichtkapital,42.4
+I181,Übernahme eines kleinen Handwerksbetriebs (ETA),R2,CAP,>5'000 CHF Pflichtkapital,57.6
+I182,Kauf profitabler Websites/Micro-SaaS,R2,CAP,>5'000 CHF Pflichtkapital,58.8
+I191,Werkvertrags-/SIA-118-Vorlagen-Generator für Handwerker,R2,LEGAL,Rechtlich heikel,64.7
+I193,Pflegeheim-Haustechnik-Wartungsservice,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),61.2
+I194,Mietservice Event-Strom/Verteiler,R2,CAP,>5'000 CHF Pflichtkapital,50.6
+I195,Kantinen-Automaten in Gewerbezonen,R2,CAP,>5'000 CHF Pflichtkapital,50.6
+I196,E-Auto-Ladestationen-Wartung (Service-Abo),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),65.9
+I198,Mieterwechsel-Koordination (Abnahme+Handwerker),R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),52.9
+I201,Störungs-Pikett-Vermittlung für Kleininstallateure,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),55.3
+I210,Messdienstleister ZEV (Zähler-Installation+Ablesung),R2,LIC,Bewilligung/Qualifikation fehlt,61.2
+I223,Fernwartungs-Gateway-Service (sichere Remote-Zugänge),R2,LIAB,Unbeherrschbare Haftung,75.3
+I229,Kundenservice-Outsourcing Wartungsplanung für Installateure,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),65.9
+I233,Druckluft-Leckage-Ortung als Service,R2,TIME,Nicht neben 2 Vollzeitjobs machbar (Präsenz/Pikett während Arbeitszeit),56.5
+I236,Rapport-zu-Rechnung Bexio-Integration für Elektriker,R2,CUTOFF,Score 72.9 unter Top-50-Schwelle 72.9,72.9
+I005,Lehrlingsverwaltung/Bildungsbericht-Tool für Lehrbetriebe,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I025,OEE-Monitoring Kit für KMU-Fertiger,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I032,Remote-Monitoring für Pumpen/Kleinanlagen (Gemeinden),R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I126,Strompreis-/Tarifdaten-API CH (ElCom-Daten),R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I128,Fachportal Wärmepumpen-Vergleich CH,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I129,Normen-/Vorschriften-Newsletter Gebäudetechnik,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I130,Ratgeberportal Stockwerkeigentum,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I144,Prüfungsvorbereitung Automatiker/Elektroinstallateur EFZ (Online),R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I146,SPS/TIA-Portal-Onlinekurs DE,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I168,OPC-UA/Modbus-Test-Tool,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I190,Vertragsfristen-Management für KMU,R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I225,Gebäudetechnik-Typenschild-Datenbank (Baujahr→Ersatz),R2,CUTOFF,Score 71.8 unter Top-50-Schwelle 72.9,71.8
+I001,Offerten-/Rapport-App für Kleinhandwerker,R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I009,Garantie-/Mängelmanagement nach Bauabnahme (SIA 118 Fristen),R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I019,KI-Prüfung von Revisionsunterlagen auf Vollständigkeit,R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I022,Ersatzteilkatalog-Digitalisierung (Explosionszeichnungen→Webshop),R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I042,Baustellen-Fotodokumentation mit Planverknüpfung,R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I107,Marktplatz Gebrauchtmaschinen CH,R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I143,Arbeitszeiterfassung Baustelle,R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I192,Medizintechnik-Geräteinventar & Prüffristen (Arztpraxen),R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I218,Brandschutz-Kontrollfristen & Mängeltracking (VKF),R2,CUTOFF,Score 70.6 unter Top-50-Schwelle 72.9,70.6
+I021,"Betriebsanleitungs-Erstellung (digital, mehrsprachig)",R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I124,Handelsregister-Monitoring-Leads (Neugründungen),R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I161,YouTube-Kanal Automatisierungstechnik DE,R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I163,Newsletter Immobilienmarkt CH für Kleininvestoren,R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I183,Stall-/Melkroboter-Fernüberwachung Alarmservice,R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I188,Gemeinde-Immobilien Instandhaltungsplanung,R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I189,Schulhaus-Technik-Inventar & Störungsmeldung,R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I209,Digitales Gebäudedossier für Eigentümer (Kauf/Verkauf),R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I213,Weiterbildungs-Compliance-Tracker (NIV-Fachkundigkeit),R2,CUTOFF,Score 69.4 unter Top-50-Schwelle 72.9,69.4
+I014,KI-Rechnungserfassung für Treuhänder,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I018,KI-Übersetzung technischer Dokumentation DE/FR/IT,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I031,Schaltschrank-Dokumentation EPLAN-Nachzeichnung,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I061,Wohnungsabnahme/Übergabeprotokoll-App,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I077,Förderbeitrags-Antragsservice (Gebäudeprogramm),R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I089,LKW-Tachograph-Datenauswertung,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I094,Lieferanten-Risikomonitoring,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I104,Sensor-Kit für Ferienwohnungen (Feuchte/Leck),R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I115,Website-Abo für Handwerker,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I122,Schema-Digitalisierung alter Papierpläne (Elektro),R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I133,Phishing-Simulation für KMU,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I137,Schadendokumentation für Verwaltungen (Wasserschäden),R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I139,Leckage-Sensor + Versicherungsrabatt-Partnerschaft,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I145,Vorbereitung Berufsprüfung Elektro-Sicherheitsberater/Projektleiter,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I149,Liquiditätsplanung für Handwerker,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I153,CO2-Bilanz-/ESG-Reporting für KMU-Zulieferer,R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I212,Dynamische-Tarif-Steuerung Boiler/WP (Smart-Grid-Ready),R2,CUTOFF,Score 68.2 unter Top-50-Schwelle 72.9,68.2
+I003,Vereinsverwaltung CH,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I030,SPS-Code-Bibliotheken/Templates verkaufen,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I048,Digitale Anlageninventarisierung bestehender Gebäude (QR-Tag),R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I073,Energie-Reporting für KMU (Grossverbraucherartikel),R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I080,Ladeinfrastruktur-Betreiberservice für Verwaltungen,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I125,Baupreisindex-Nischen-Benchmark Gebäudetechnik,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I131,Vergleichsportal Hausverwaltungen,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I136,Cyber-Readiness für CRA (EU Cyber Resilience Act) bei Geräteherstellern,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I152,Mietzahlungs-Monitoring für Privatvermieter,R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I164,Automatisierungs-Lernspiel (SPS-Puzzles),R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I170,"Swiss-API-Toolkit (QR-Rechnung, eBill)",R2,CUTOFF,Score 67.1 unter Top-50-Schwelle 72.9,67.1
+I002,Schichtplanung für Gastro-KMU,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I007,Fahrzeugflotten-Kosten für KMU,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I076,PV-Offertvergleich-Plattform,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I114,Google-Business-Profile-Pflege für Handwerker,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I148,Lernplattform für überbetriebliche Kurse (ÜK-Inhalte),R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I172,Vermittlung Überschussbestände Industrie↔Broker,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I206,Produktdaten-Qualitätsscore für Händlerkataloge,R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I227,Gemeinsames Lernnetzwerk Hauswarte (Kurse Haustechnik),R2,CUTOFF,Score 65.9 unter Top-50-Schwelle 72.9,65.9
+I008,"Subunternehmer-Dokumentenprüfung (Bau, Lohnschutz)",R2,CUTOFF,Score 64.7 unter Top-50-Schwelle 72.9,64.7
+I072,Lastmanagement E-Laden in MFH (Beratung+Konfig),R2,CUTOFF,Score 64.7 unter Top-50-Schwelle 72.9,64.7
+I090,Einkaufsgemeinschaft für Kleinhandwerker,R2,CUTOFF,Score 64.7 unter Top-50-Schwelle 72.9,64.7
+I121,Technische Redaktion as a Service,R2,CUTOFF,Score 64.7 unter Top-50-Schwelle 72.9,64.7
+I219,Benchmark Nebenkosten pro m² (Datenprodukt),R2,CUTOFF,Score 64.7 unter Top-50-Schwelle 72.9,64.7
+I053,Legionellen-Prüffristen & Protokoll-Tool,R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I091,Preisvergleich Elektromaterial für Installateure,R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I101,Shop für Werkzeug-Nischen (Prüfgeräte),R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I109,Lehrstellen-Marktplatz Technik,R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I110,Handwerker-Offertenportal,R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I159,Reuse-Plattform für Elektro-Restmaterial zwischen Firmen,R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I224,Online-Shop für Ersatzteile Wärmepumpen/Heizungen (B2C+B2B),R2,CUTOFF,Score 63.5 unter Top-50-Schwelle 72.9,63.5
+I096,Nischen-Grosshandel Hutschienen-/Automationskomponenten,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I098,Import-Generalvertretung einer EU-Nischenmarke,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I111,Parkplatz-Vermietung MFH,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I113,Fakturierung-Outsourcing für Kleinhandwerker,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I162,Fachpodcast Gebäudetechnik CH,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I187,Channel-Management für kleine Hotels,R2,CUTOFF,Score 62.4 unter Top-50-Schwelle 72.9,62.4
+I084,Kurier-Disposition Software,R2,CUTOFF,Score 61.2 unter Top-50-Schwelle 72.9,61.2
+I099,Shop für Ersatzteile Haushaltsgeräte,R2,CUTOFF,Score 61.2 unter Top-50-Schwelle 72.9,61.2
+I184,Landmaschinen-Ersatzteilhandel online,R2,CUTOFF,Score 61.2 unter Top-50-Schwelle 72.9,61.2
+I064,Immobilienbewertung für Private (Automatisierte AVM),R2,CUTOFF,Score 60.0 unter Top-50-Schwelle 72.9,60.0
+I177,Schlüsselservice/Schliessanlagen-Verwaltung,R2,CUTOFF,Score 60.0 unter Top-50-Schwelle 72.9,60.0
+I214,Ausschreibungs-Unterlagen-Aufbereitung für GT-Subunternehmer,R2,CUTOFF,Score 60.0 unter Top-50-Schwelle 72.9,60.0
+I230,Immobilien-Datenraum für Verkäufer MFH,R2,CUTOFF,Score 60.0 unter Top-50-Schwelle 72.9,60.0
+I033,Schulungskits SPS für Berufsschulen,R2,CUTOFF,Score 58.8 unter Top-50-Schwelle 72.9,58.8
+I047,Rückbau-/Materialbörse (Reuse Bauteile),R2,CUTOFF,Score 58.8 unter Top-50-Schwelle 72.9,58.8
+I087,Fahrschul-Software,R2,CUTOFF,Score 58.8 unter Top-50-Schwelle 72.9,58.8
+I106,3D-Druck-Ersatzteile auf Anfrage,R2,CUTOFF,Score 58.8 unter Top-50-Schwelle 72.9,58.8
+I035,"Anlagen-Kennzeichnung/Beschriftung-Service (Labels, BMK)",R2,CUTOFF,Score 57.6 unter Top-50-Schwelle 72.9,57.6
+I081,Strassenlampen/Beleuchtungs-Kataster,R2,CUTOFF,Score 57.6 unter Top-50-Schwelle 72.9,57.6
+I142,Lehrlingsmarketing für Handwerksbetriebe,R2,CUTOFF,Score 57.6 unter Top-50-Schwelle 72.9,57.6
+I151,Krypto-Steuerreport CH,R2,CUTOFF,Score 57.6 unter Top-50-Schwelle 72.9,57.6
+I199,Anlagekennzeichnung+Inventar als Basis für Verkaufs-Due-Diligence,R2,CUTOFF,Score 57.6 unter Top-50-Schwelle 72.9,57.6
+I088,Umzugs-Vermittlung,R2,CUTOFF,Score 56.5 unter Top-50-Schwelle 72.9,56.5
+I102,Refurbished Industrie-Laptops/Tablets,R2,CUTOFF,Score 56.5 unter Top-50-Schwelle 72.9,56.5
+I045,NPK-Leistungsverzeichnis-Erstellung Outsourcing,R2,CUTOFF,Score 55.3 unter Top-50-Schwelle 72.9,55.3
+I097,Restposten-Aufkauf Elektromaterial,R2,CUTOFF,Score 55.3 unter Top-50-Schwelle 72.9,55.3
+I116,Unternehmensnachfolge-Matching kleine KMU,R2,CUTOFF,Score 55.3 unter Top-50-Schwelle 72.9,55.3
+I221,Planarchiv-Digitalisierung für Gemeinden/Bauämter,R2,CUTOFF,Score 55.3 unter Top-50-Schwelle 72.9,55.3
+I222,Digitaler Zwilling light für Retrofit-Angebote,R2,CUTOFF,Score 55.3 unter Top-50-Schwelle 72.9,55.3
+I160,Materialpass/Bauteil-Inventar bei Rückbau,R2,CUTOFF,Score 52.9 unter Top-50-Schwelle 72.9,52.9
+I232,Fernwärme-Anschluss-Beratung für STWEG,R2,CUTOFF,Score 52.9 unter Top-50-Schwelle 72.9,52.9
+I063,Leerstand-/Zwischennutzung-Vermittlung,R2,CUTOFF,Score 50.6 unter Top-50-Schwelle 72.9,50.6
+I231,Velo-/E-Bike-Abstellanlagen-Planung MFH,R2,CUTOFF,Score 45.9 unter Top-50-Schwelle 72.9,45.9
