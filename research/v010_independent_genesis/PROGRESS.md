@@ -7,3 +7,14 @@
 - Laufend: 7 Recherche-Stränge (Building Intelligence-Konkurrenz; IDS/Maintenance; Energie/Immobilien ZEV-STWEG-NK; Industrie/CE/Obsoleszenz/simap/Leads/Lernen; Recht CH; Exits/Bewertungen; Top-50-Restnischen).
 - Vorläufiger Favorit (nur Prior, unbelegt): ZEV/vZEV/LEG-Abrechnung für MFH.
 - Negative Erkenntnis: Building Intelligence fällt schon im Prior-Screening wegen fehlender Wiederkehr zurück.
+
+## Checkpoint 2 (2026-12-17, Recherche abgeschlossen)
+- 9 Recherche-Stränge fertig (R_A–R_I), 425 Quellen, alle E3 (Seitenabrufe durch Netzwerk-Allowlist blockiert).
+- Negative Erkenntnisse: Vorab-Favorit ZEV widerlegt (CHF 27–78/Einheit/J); STWEG-/Vermieter-/PV-/E-Lade-Software gesättigt; NIV-Erinnerung durch Netzbetreiber; Building Intelligence: schwacher Zahler; Verwaltung nicht nebenberuflich (Bewy existiert).
+- Neue Kandidaten aus Recherche: I237 Verwaltung, I238 S7-300-Audit, I239 MVO-Portal.
+
+## Checkpoint 3 (2026-12-17, Abschluss)
+- R3–R8 abgeschlossen, alle Pflichtdateien erstellt, Berechnungen reproduzierbar (`models/run_all.sh`, Tests 6/6).
+- Entscheid: NO QUALIFIED BUSINESS FOUND; CONDITIONAL GO FOR MARKET VALIDATION für I054; I239 FURTHER RESEARCH; I237 PIVOT.
+- Offen: Volltext-Verifikation zentraler Quellen (fedlex, eur-lex, BFS) bei freigegebenem Netzwerk; echte Kundengespräche (nur Gründer).
+- Tatsächliche Arbeitszeit: eine Session, nicht 48 h.

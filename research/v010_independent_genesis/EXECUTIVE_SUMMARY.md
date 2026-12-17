@@ -1,0 +1,13 @@
+# EXECUTIVE SUMMARY – EMPIRE GENESIS V010
+
+**Entscheid: NO QUALIFIED BUSINESS FOUND.** Gleichzeitig **CONDITIONAL GO FOR MARKET VALIDATION** für einen ETIM/BMEcat-Produktdatenservice (I054).
+
+- **Umfang:** 236 Ideen in über 40 Sektoren, 9 Recherche-Stränge mit ca. 250 Websuchen und 425 Quellen, Finanzmodelle für 15 Kandidaten mit Szenarien A–E, 9 Stresstests und 3 Zeitbudgets, Scoring mit Sensitivität. Alles lief in **einer Session, nicht 48 h**.
+- **Evidenzgrenze:** Alle Quellen sind nur Suchtreffer (E3), weil die Umgebung Seitenabrufe blockierte. Es gab null Kundengespräche. V008/V009 lagen nicht vor.
+- **Kernbefund:** Fast jede kapitalarme Software-Nische in der Schweiz ist bereits zu sehr tiefen Preisen besetzt. Beispiele: ZEV-Abrechnung CHF 27–78 pro Einheit und Jahr, STWEG-Software CHF 9–39 pro Monat, E-Laden-Abrechnung CHF 5–10 pro Ladepunkt und Monat, PV-Monitoring gratis.
+- **Bester Kandidat für einen Test:** I054, ein KI-gestützter ETIM/BMEcat-Datenservice für kleine Schweizer Elektro- und HLKS-Lieferanten. Händler verlangen diese Daten, und es gibt einen bezahlten Dienstleistungsmarkt. Die Arbeit ist remote und abends machbar und passt zum Automatiker-Profil. **Schwächen:** geringer Burggraben, Preisdruck durch KI, wirtschaftlich knapp (Bruch bei −11 % Preis).
+- **Zweiter Kandidat:** I239, ein Portal für digitale Betriebsanleitungen nach EU-Maschinenverordnung (ab 20.01.2027, Anleitungen mindestens 10 Jahre online). Die Stückökonomie ist robust, aber die digitale Anleitung ist optional, und ein „PDF auf der Website“ genügt vielleicht. Nur Interviews, nichts bauen.
+- **Dritter Kandidat:** I237, Boutique-Liegenschaftsverwaltung. Die Honorare sind gut belegt (4–5 % des Mietertrags), die Arbeit ist aber **nicht nebenberuflich** zu leisten, und Bewy besetzt das Modell bereits. **PIVOT REQUIRED**, als Lernpfad zur Immobilienvision wertvoll.
+- **Bisherige Favoriten:** Building Intelligence ist schlechter (schwacher Zahler, CADMEC/ShareDoc besetzen den Standard, kaum wiederkehrende Einnahmen) und **NO GO** als Fundament. Maintenance Intelligence ist schlechter (gesättigt, der Netzbetreiber erinnert bereits an die NIV-Fristen). Industrial Data Systems ist besser und in revidierter Form der Favorit.
+- **Ziele:** Kein Modell ersetzt im Basisfall innert 5 Jahren nebenberuflich zwei Löhne. CHF 100k Gewinn pro Monat bräuchten etwa 1'400–2'900 Kunden und 18–26 Mitarbeitende. Das ist ein Extremszenario, kein Plan.
+- **Nächster Schritt (durch die Gründer):** 30-Tage-Test nach `MARKET_VALIDATION_PLAN.md`, 0–500 CHF. GO erst bei mindestens 2 **bezahlten** Pilotaufträgen. Vorher die eigenen Arbeitsverträge prüfen.
