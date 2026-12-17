@@ -1,0 +1,16 @@
+id,name,arpa_mrr,cust_for_10k_MRR,cust_for_50k_MRR,cust_for_100k_MRR,cust_for_500k_MRR,cust_for_1000k_MRR,profit_20k,profit_50k,profit_100k,profit_250k
+I237,Boutique-Liegenschaftsverwaltung kleine MFH/STWEG,575,18,87,174,870,1740,231 Kd / 12 FTE,411 Kd / 19 FTE,811 Kd / 37 FTE,1911 Kd / 85 FTE
+I239,MVO-Portal digitale Betriebsanleitungen (10-J-Hosting),99,102,506,1011,5051,10102,791 Kd / 6 FTE,1451 Kd / 9 FTE,2901 Kd / 18 FTE,6981 Kd / 42 FTE
+I054,ETIM/BMEcat-Produktdatenservice (KI-gestützt) – Industrial Data,250,40,200,400,2000,4000,361 Kd / 7 FTE,811 Kd / 15 FTE,1441 Kd / 26 FTE,3671 Kd / 65 FTE
+I040,Building Intelligence – Revisionsunterlagen-Service,30,334,1667,3334,16667,33334,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I049,Maintenance Intelligence – Prüffristen/Wartungs-SaaS,79,127,633,1266,6330,12659,2971 Kd / 22 FTE,7421 Kd / 55 FTE,13991 Kd / 103 FTE,34961 Kd / 257 FTE
+I020,CE/MVO-2027-Dokumentationsservice,50,200,1000,2000,10000,20000,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I238,S7-300-Obsoleszenz-Audit + Beschaffungsdesk,80,125,625,1250,6250,12500,2901 Kd / 22 FTE,6431 Kd / 48 FTE,12451 Kd / 92 FTE,30911 Kd / 228 FTE
+I023,Obsolete-Automationsteile-Handel (Marge je aktivem Käufer),150,67,334,667,3334,6667,961 Kd / 14 FTE,2401 Kd / 35 FTE,4491 Kd / 63 FTE,11361 Kd / 160 FTE
+I058,Nebenkostenabrechnung-Service Privatvermieter,37.5,267,1334,2667,13334,26667,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I070,ZEV/LEG-Setup + Abrechnung (regional),50,200,1000,2000,10000,20000,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I141,Jobportal Gebäudetechnik-Fachkräfte,25,400,2000,4000,20000,40000,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I217,Kältemittel-Prüffristen-Tool (ChemRRV),25,400,2000,4000,20000,40000,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I204,Ersatzteilkatalog-Service kleine Maschinenbauer,150,67,334,667,3334,6667,491 Kd / 6 FTE,1331 Kd / 15 FTE,2431 Kd / 27 FTE,5941 Kd / 64 FTE
+I060,Erneuerungsfonds-/Instandsetzungsplanung STWEG,15,667,3334,6667,33334,66667,nicht erreichbar,nicht erreichbar,nicht erreichbar,nicht erreichbar
+I200,Betriebsoptimierungs-Reports aus GLT-Daten,200,50,250,500,2500,5000,831 Kd / 16 FTE,1801 Kd / 33 FTE,3331 Kd / 59 FTE,7921 Kd / 138 FTE
