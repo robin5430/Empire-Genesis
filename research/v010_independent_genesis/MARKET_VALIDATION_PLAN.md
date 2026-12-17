@@ -28,7 +28,7 @@
 | Eigene Stunden je 100 Artikel im Pilot | ≤ 6 h | 6–12 h | > 12 h |
 
 ## Test 2 – I239 MVO-Portal (Priorität 2, parallel nur Interviews, kein Bau)
-**Testangebot (nur als Beschreibung im Gespräch, keine Veröffentlichung):** „MVO-konforme Bereitstellung digitaler Betriebsanleitungen: QR pro Maschine/Seriennummer, Versionierung, Manipulationsschutz, 10-Jahres-Verfügbarkeitsgarantie mit Escrow, Papierversand auf Verlangen. CHF 99/Mt für bis 50 Maschinen.“
+**Testangebot (nur als Beschreibung im Gespräch, keine Veröffentlichung):** „MVO-konforme Bereitstellung digitaler Betriebsanleitungen: QR pro Maschine/Seriennummer, Versionierung, digitale Konformitätserklärung, 10-Jahres-Verfügbarkeitsgarantie mit Escrow, Papierversand auf Verlangen. CHF 99/Mt für bis 50 Maschinen.“
 **Zielgruppe:** 20 recherchierte Sondermaschinenbauer (10–150 MA) mit EU-Export.
 **Kernfragen:**
 1. Planen Sie ab 2027 digitale Anleitungen? Warum (nicht)?

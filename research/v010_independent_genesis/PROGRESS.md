@@ -18,3 +18,8 @@
 - Entscheid: NO QUALIFIED BUSINESS FOUND; CONDITIONAL GO FOR MARKET VALIDATION für I054; I239 FURTHER RESEARCH; I237 PIVOT.
 - Offen: Volltext-Verifikation zentraler Quellen (fedlex, eur-lex, BFS) bei freigegebenem Netzwerk; echte Kundengespräche (nur Gründer).
 - Tatsächliche Arbeitszeit: eine Session, nicht 48 h.
+
+## Checkpoint 4 (2026-12-17, Primärverifikation)
+- Eigene persönliche Umgebung „empire-genesis“ mit Zugriff auf eur-lex, fedlex, BFS und SECO angelegt (vom Nutzer freigegeben).
+- Volltext geprüft (E1): MVO Art. 10 Abs. 3/7/8, Erwägungsgrund 40, Art. 54 + Berichtigung (20.01.2027 bestätigt); OR Art. 100, 321a, 332, 404, 544.
+- **Korrektur:** „Manipulationsschutz“ ist keine MVO-Pflicht → aus den Dokumenten entfernt; Red-Team-These „PDF genügt“ verstärkt. Neu: digitale Konformitätserklärung ebenfalls ≥10 J. online.

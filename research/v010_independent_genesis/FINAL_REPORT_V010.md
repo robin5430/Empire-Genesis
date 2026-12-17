@@ -6,11 +6,11 @@ Stand: 2026-12-17 · Branch `claude/gifted-tesla-r0swg4` · Commit: siehe Kapite
 ## 1. Executive Summary
 **Entscheid: NO QUALIFIED BUSINESS FOUND – mit CONDITIONAL GO FOR MARKET VALIDATION für einen Kandidaten.**
 
-Aus 236 Konzepten (+3 aus der Recherche entstandene) erfüllt **keines** die Qualifikationsschwelle. Diese lautet: belegter Kundenbedarf, belegte Zahlungsbereitschaft, nebenberufliche Machbarkeit, Score ≥ 70 und Evidenz ≥ 3/5. Der beste Kandidat erreicht 62/100 bei Evidenz 2/5. Es gibt null Kundengespräche, und keine Quelle konnte vollständig gelesen werden (Netzwerk-Beschränkung, alles E3). Mehr Desk-Research ändert daran wenig. **Jetzt müssen echte Kunden befragt werden.**
+Aus 236 Konzepten (+3 aus der Recherche entstandene) erfüllt **keines** die Qualifikationsschwelle. Diese lautet: belegter Kundenbedarf, belegte Zahlungsbereitschaft, nebenberufliche Machbarkeit, Score ≥ 70 und Evidenz ≥ 3/5. Der beste Kandidat erreicht 62/100 bei Evidenz 2/5. Es gibt null Kundengespräche. Fast alle Quellen sind nur Suchtreffer (E3); erst am Schluss konnten nach Netzwerkfreigabe die Kernrechtsgrundlagen (EU-MVO + Berichtigung, OR) im Volltext geprüft werden (E1, `raw/R_J`). Mehr Desk-Research ändert daran wenig. **Jetzt müssen echte Kunden befragt werden.**
 
 Für die Marktvalidierung (nicht für eine Gründung) empfohlen:
 1. **I054 – KI-gestützter ETIM/BMEcat-Produktdatenservice** für kleine Schweizer Elektro-/HLKS-Lieferanten. Es ist die revidierte Form von ChatGPTs Kandidat B „Industrial Data Systems“. *CONDITIONAL GO FOR MARKET VALIDATION.* Bedingungen: Arbeitsverträge geprüft, Test mit 0–500 CHF, GO erst ab ≥ 2 bezahlten Pilotaufträgen.
-2. **I239 – Portal für digitale Betriebsanleitungen nach EU-Maschinenverordnung 2023/1230** (ab 20.01.2027). *FURTHER RESEARCH REQUIRED* (nur Interviews, nichts bauen). Die Pflicht ist optional, und „PDF auf der Website“ ist die wahrscheinlichste Alternative.
+2. **I239 – Portal für digitale Betriebsanleitungen und Konformitätserklärungen nach EU-Maschinenverordnung 2023/1230** (ab 20.01.2027, Art. 10 Abs. 7/8 im Volltext geprüft). *FURTHER RESEARCH REQUIRED* (nur Interviews, nichts bauen). Die Pflicht ist optional, und „PDF auf der Website“ ist die wahrscheinlichste Alternative.
 3. **I237 – Boutique-Liegenschaftsverwaltung**: *PIVOT REQUIRED*. Der bezahlte Markt ist belegt, die Arbeit aber nicht nebenberuflich leistbar, und Bewy besetzt das KI-Modell bereits. Wertvoll als **Lern- und Karrierepfad** zur Immobilienvision, nicht als erstes Unternehmen.
 
 **Vergleich mit den bisherigen Favoriten:** Building Intelligence ist **schlechter** als I054 und I239 (schwacher Zahler, Plattformen besetzt, kaum wiederkehrend). Maintenance Intelligence ist **schlechter** (gesättigt, Kernschmerz bereits gelöst). Industrial Data Systems ist **besser** als A und C und in revidierter Form der Favorit für die Validierung.
@@ -23,7 +23,7 @@ Für die Marktvalidierung (nicht für eine Gründung) empfohlen:
 | Dauer | eine Cloud-Session am 2026-12-17, **nicht 48 h** |
 | Ideen | 236 in R1 (Evidenz A), +3 aus Recherche (I237–I239) |
 | Recherche | 9 Stränge (8 parallele Recherche-Agenten + eigene Suchen), ca. 250 Websuchen |
-| Quellen | 425 in `SOURCES.csv`, **alle E3** (nur Suchtreffer). Vollständige Seitenabrufe scheiterten an der Netzwerk-Allowlist (admin.ch, fedlex, Anbieter-Websites) |
+| Quellen | 428 in `SOURCES.csv`: 425 E3 (nur Suchtreffer, Seitenabrufe scheiterten an der Netzwerk-Allowlist) + **3 E1 Volltexte** (MVO, MVO-Berichtigung, OR) nach Freigabe einer eigenen Umgebung. Dabei **eine Sekundärquellen-Behauptung widerlegt** (kein „Manipulationsschutz“ in Art. 10 Abs. 7 MVO) |
 | Modelle | Python-Monatsmodell, 15 Kandidaten × (5 Szenarien + 9 Stresstests + 3 Zeitbudgets), Bruchpunktanalyse, 100-Punkte-Scoring mit 6 Gewichtungsvarianten + 5'000 Monte-Carlo-Gewichtungen, Exit-Rechner. Tests 6/6 bestanden |
 | Technische Experimente | **keine** (begründet in TECHNICAL_FEASIBILITY) |
 | V008/V009 | **nicht im Repository → nicht überprüft**, nur berichtete Vorgeschichte |
@@ -72,7 +72,7 @@ Quellen: `FINANCIAL_MODELS.csv`, `models/scaling_requirements.csv`, `STRESS_TEST
 |---|---|---|---|---|
 | 1 | Name | DataReady – Produktdaten für den CH-Grosshandel | ManualVault – MVO-konforme digitale Betriebsanleitungen | – |
 | 2 | Vision | Datenpartner kleiner Hersteller im DACH-Elektro-/HLKS-Handel, später Daten-Qualitätssoftware | Standard-Infrastruktur für Pflichtdokumente von KMU-Maschinenbauern in DACH | regionale, digitale Verwaltung kleiner MFH/STWEG |
-| 3 | Kundenproblem | Händler verlangen ETIM+BMEcat, kleinen Lieferanten fehlen Know-how und Zeit | 10-J-Verfügbarkeit, Manipulationsschutz, Papier auf Verlangen, Versionierung je Seriennummer | Eigentümer wollen Verwaltung ohne hohe Kosten |
+| 3 | Kundenproblem | Händler verlangen ETIM+BMEcat, kleinen Lieferanten fehlen Know-how und Zeit | 10-J-Online-Verfügbarkeit von Anleitung **und** digitaler Konformitätserklärung (Art. 10 Abs. 7/8 MVO, E1), Papier auf Verlangen innert 1 Monat, Versionierung je Seriennummer | Eigentümer wollen Verwaltung ohne hohe Kosten |
 | 4 | Erstes Produkt | Datenaudit (gratis) → Festpreis-Klassifizierung → Pflege-Retainer | Interview-Prototyp (Klick-Dummy) → Pilot mit 1 Kunden nach Freigabe | Back-Office-Service für bestehende Verwaltungen (Pivot) |
 | 5 | Zielkunde | CH-Lieferanten/Importeure 5–100 MA, 50–5'000 Artikel, ohne PIM-Team | Sondermaschinenbauer 10–150 MA mit EU-Export | kleine Verwaltungen (Pivot) |
 | 6 | Wettbewerb | ITEK, automa.net, interne Teams, Händler-Services, PIM-Agenturen | Quanos, Docufy, Eckelmann, GDS, Procomp, PDF-Website | Bewy, regionale Verwaltungen, Fairwalter |
@@ -130,7 +130,7 @@ Quellen: `FINANCIAL_MODELS.csv`, `models/scaling_requirements.csv`, `STRESS_TEST
 7. **Keine Diversifikation**, bevor das erste Geschäft stabil ist.
 
 ## 9. Unabhängiger Audit (eigene Resultate)
-1. **Recherchiert oder spekuliert?** Beides. Es gab ~250 echte Websuchen und 425 Quellen, aber nur Snippets (E3), keine Volltexte. Alle Ideenscores in R1/R2 und alle Finanzparameter sind Annahmen.
+1. **Recherchiert oder spekuliert?** Beides. Es gab ~250 echte Websuchen und 428 Quellen, fast nur Snippets (E3). Die Volltextprüfung der MVO hat eine verbreitete Sekundärbehauptung widerlegt. Das zeigt, wie fehleranfällig E3 ist. Alle Ideenscores in R1/R2 und alle Finanzparameter sind Annahmen.
 2. **Belastbar:** regulatorische Eckdaten (MVO 20.01.2027 und Pflichten digitaler Anleitungen, NIV-Fristen, LEG ab 2026), Konkurrenzexistenz und publizierte Preise (ZEV, STWEG-Software, E-Laden, CMMS), Verwaltungshonorare. Jeweils E3, also mit Gegenprüfung.
 3. **Unbestätigt:** Anzahl Zielkunden, Zahlungsbereitschaft, Neukundenraten, Stunden je Kunde, Churn. Das sind die wichtigsten Modelltreiber.
 4. **Auswahlbias:** Der Gründerfit hat technische Themen bevorzugt. I237–I239 wurden erst während der Recherche ergänzt (R1-Liste unvollständig). Die Scores für die Top 3 stammen vom selben Bewerter, der die Ideen generiert hat.

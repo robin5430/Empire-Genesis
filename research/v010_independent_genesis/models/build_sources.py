@@ -26,7 +26,7 @@ for f in sorted(glob.glob(os.path.join(base, "raw", "R_*.md"))):
         # dann jede Quelle E3 (Snippet), auch wenn ein Agent wegen offizieller Domain E1/E2 notierte.
         primary = bool(re.search(r"admin\.ch|fedlex|\.gov|europa\.eu|ch\.ch|easygov|ahv-iv|kbob|bfs|estv|zh\.ch|be\.ch|bs\.ch", url))
         out.append(dict(strand=strand, title=cells[0] if not cells[0].isdigit() else cells[1], url=url, cells=" | ".join(cells),
-                        reliability="E3", agent_label=(re.search(r"E[123]", rel).group(0) if rel else "U"), primary_domain=primary))
+                        reliability=("E1" if strand=="J" else "E3"), agent_label=(re.search(r"E[123]", rel).group(0) if rel else "U"), primary_domain=primary))
 with open(os.path.join(base, "SOURCES.csv"), "w", newline="", encoding="utf-8") as fh:
     w = csv.writer(fh); w.writerow(["source_id", "strand", "title", "url", "reliability", "agent_label", "primary_domain", "retrieved", "full_row"])
     for i, r in enumerate(out, 1):

@@ -18,7 +18,7 @@
 |---|---|---|
 | Upload PDF/HTML, Versionierung je Maschine/Seriennummer | einfach | Standard-Webentwicklung |
 | QR-Code-Generierung, permanente URLs | einfach | **Kern-Risiko: URL-Stabilität über 10+ Jahre** → eigene Domain des Kunden als Option |
-| Manipulationsschutz | mittel | Hash/Signatur je Version, Audit-Log, unveränderbare Ablage |
+| Integritätsnachweis (freiwilliges Qualitätsmerkmal, **keine** MVO-Pflicht laut Volltext R_J) | mittel | Hash/Signatur je Version, Audit-Log |
 | Schutz gegen Verlust | mittel | Mehrfach-Backup CH/EU, Export, Escrow |
 | Papier-auf-Verlangen-Prozess (1 Monat) | einfach | Formular + Druckdienstleister |
 | Mehrsprachigkeit, KI-Übersetzung | mittel | menschliche Freigabe nötig (Sicherheitsinformationen!) |
@@ -29,5 +29,5 @@ Technisch nichts Neues: ERP (z. B. Fairwalter, ab CHF 29/Mt), E-Banking, KI für
 
 ## Warum existiert das Unternehmen noch, wenn KI viel besser und billiger wird?
 - **I054:** Die reine Klassifizierungsarbeit wird **sehr wahrscheinlich** stark entwertet (Händler oder Hersteller automatisieren selbst). Überleben nur als Datenverantwortungs- und Qualitätspartner mit Haftung, Pflege, Händlerintegration oder als Software. → zeitlich begrenzte Chance, Transformation einplanen.
-- **I239:** Die Pflicht zur 10-jährigen, manipulationssicheren Verfügbarkeit bleibt bestehen, wie gut KI auch wird. Der Wert liegt in Kontinuität und Compliance, nicht in Intelligenz. → robuster.
+- **I239:** Die Pflicht zur mindestens 10-jährigen Online-Verfügbarkeit (Art. 10 Abs. 7 lit. c MVO, E1) bleibt bestehen, wie gut KI auch wird. Der Wert liegt in Kontinuität und Compliance, nicht in Intelligenz. → robuster.
 - **I237:** Gebäude brauchen auch in 20 Jahren eine verantwortliche Person. KI senkt die Kosten, drückt aber auch die Honorare.

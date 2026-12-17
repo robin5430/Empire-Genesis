@@ -9,7 +9,7 @@ Alle Befunde: Websuche-Zusammenfassungen (E3). Kein Seitenabruf möglich.
 
 ## 2. EU-Maschinenverordnung 2023/1230 – digitale Betriebsanleitungen (neuer Kandidat I239)
 - Gilt ab 20.01.2027 ohne Übergangsfrist; digitale Anleitung ist **zulässig, nicht Pflicht**.
-- Wer digital bereitstellt: Online-Verfügbarkeit für die erwartete Lebensdauer, mind. 10 Jahre; Schutz gegen Manipulation, Verlust, unbefugten Zugriff; Papierversion auf Verlangen innert 1 Monat kostenlos; Zugangshinweis auf der Maschine. Bei Laien-Maschinen bleiben Sicherheitsinfos auf Papier Pflicht.
+- Wer digital bereitstellt: Online-Verfügbarkeit für die erwartete Lebensdauer, mind. 10 Jahre; ~~Schutz gegen Manipulation, Verlust, unbefugten Zugriff~~ (**KORRIGIERT in R_J: nicht im Verordnungstext**); Papierversion auf Verlangen innert 1 Monat kostenlos; Zugangshinweis auf der Maschine. Bei Laien-Maschinen bleiben Sicherheitsinfos auf Papier Pflicht.
 - Schweiz: KMU-Forum des Bundes unterstützt am 06.11.2025 den Entwurf zur Totalrevision der MaschV (digitale Bereitstellung spart Druckkosten) und verlangt Hilfestellungen für KMU.
 - Anbieter von Content-Delivery-Portalen: Quanos (iq for documentation, Referenz Güdel Group AG CH), Docufy (JUNOfy), Eckelmann E°EDP, GDS easybrowse, Procomp Dokuportal, Fluid Topics, Reinisch. Preise durchweg „auf Anfrage“ (Enterprise-Fokus).
 - **Kritischer Punkt:** Die Verordnung schreibt kein Portal vor. Ein PDF auf der eigenen Website mit Versionierung kann genügen. Die Zahlungsbereitschaft für ein Spezialportal ist **unbekannt (U)**.

@@ -3,14 +3,14 @@
 > **Allgemeine Information, keine Rechts- oder Steuerberatung.** Kein Gesetzestext konnte vollständig gelesen werden (fedlex/kmu.admin/estv blockiert). Grundlage: `raw/R_E_legal_ch.md` (60 Quellen, E3), Kennzeichnung [V] = per Quelle belegt, [NV] = nicht verifiziert.
 
 ## Sofort-Pflichten vor jedem Schritt (beide Gründer)
-1. **Eigenen Arbeitsvertrag lesen** auf: Nebenbeschäftigungsklausel, Konkurrenzverbot, IP-/Erfindungsklausel. Art. 321a OR verbietet konkurrenzierende Nebenarbeit (auch unentgeltliche), Abs. 3 kann vertraglich verschärft werden [V]. Erfindungen und Software, die in Erfüllung der Arbeitspflicht entstehen, gehören dem Arbeitgeber (Art. 332 OR, Art. 17 URG) [V].
+1. **Eigenen Arbeitsvertrag lesen** auf: Nebenbeschäftigungsklausel, Konkurrenzverbot, IP-/Erfindungsklausel. Art. 321a Abs. 3 OR [E1]: keine entgeltliche Arbeit für Dritte, soweit sie die Treuepflicht verletzt, insbesondere den Arbeitgeber konkurrenziert. Abs. 1 (allgemeine Treuepflicht) kann auch unentgeltliche oder eigene Konkurrenztätigkeit erfassen [V]. Abs. 4: Geschäftsgeheimnisse nie verwerten [E1]. Erfindungen und Software, die in Erfüllung der Arbeitspflicht entstehen, gehören dem Arbeitgeber (Art. 332 Abs. 1 OR [E1]; Software: Art. 17 URG [V]). Per schriftlicher Abrede auch Gelegenheitserfindungen (Art. 332 Abs. 2) [E1].
 2. **Keine Arbeitszeit, Geräte, Daten, Kunden oder Lieferanten des Arbeitgebers verwenden.** Für I054/I238/I023 besonders heikel, wenn der Arbeitgeber in der Automationsbranche tätig ist. Kunden oder Lieferanten des Arbeitgebers sind tabu.
 3. Arbeitszeit über alle Tätigkeiten: Höchstarbeits- und Ruhezeiten gelten über alle Arbeitgeber hinweg (SECO). Bei Selbständigkeit greift das ArG nicht direkt, die Erholungsfähigkeit aber schon [V/NV].
 
 ## Rechtsform
 | Form | Haftung | Kapital | Eignung |
 |---|---|---|---|
-| Einfache Gesellschaft (entsteht automatisch bei Zusammenarbeit ohne Vertrag) | **solidarisch, unbeschränkt, nicht subsidiär** (Art. 544 Abs. 3 OR) [V] | 0 | nur mit schriftlichem Gesellschaftsvertrag; für Markttest akzeptabel |
+| Einfache Gesellschaft (entsteht automatisch bei Zusammenarbeit ohne Vertrag) | **solidarisch** gegenüber Dritten, „unter Vorbehalt anderer Vereinbarung“ (Art. 544 Abs. 3 OR) [E1, Volltext R_J] | 0 | nur mit schriftlichem Gesellschaftsvertrag; für Markttest akzeptabel |
 | Einzelfirma (ein Gründer, anderer beteiligt via Vertrag) | unbeschränkt | 0 | HR-Pflicht ab CHF 100'000 Umsatz (Art. 36 HRegV) [V] |
 | GmbH | beschränkt | CHF 20'000 + ~2–5k Gründung [V/E3] | **erst nach validiertem Umsatz**; vor Exit zwingend (Steuern, Übertragbarkeit) |
 | AG | beschränkt | CHF 100'000 (50k einbezahlt) [NV] | später/Holding |

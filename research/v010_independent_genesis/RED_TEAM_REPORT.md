@@ -16,7 +16,8 @@ Ziel: jede positive Hypothese der Top 5 und der drei Altkandidaten aktiv widerle
 | Positive Hypothese | Gegenargument | Status |
 |---|---|---|
 | „Neue Pflicht ab 2027“ | Die digitale Anleitung ist **erlaubt, nicht Pflicht**. Papier bleibt zulässig. | **widerlegt als Zwang**; bleibt eine Option mit Kostenersparnis |
-| „Hersteller brauchen ein Portal“ | Ein PDF auf der eigenen Website erfüllt die Verordnung möglicherweise, wenn Versionierung, Schutz und Verfügbarkeit organisiert sind | **wahrscheinlich grösster Killer** |
+| „Hersteller brauchen ein Portal“ | Laut Volltext (R_J) verlangt Art. 10 Abs. 7 nur Zugangshinweis, druck-/speicherbares Format, ≥10 J. online und Papier auf Verlangen, **keinen Manipulationsschutz**. Ein PDF auf der eigenen Website genügt also, wenn die 10 Jahre organisiert sind. | **grösster Killer, durch E1 verstärkt** |
+| „Nur Anleitungen“ | Art. 10 Abs. 8: auch digitale EU-Konformitätserklärungen ≥10 J. online → grösserer Pflichtumfang | leicht positiv |
 | „Lock-in 10 Jahre = tiefer Churn“ | Gilt nur, wenn Kunden einem Startup die 10-Jahres-Pflicht anvertrauen. Ohne Escrow/Export kauft niemand. | offen |
 | „Enterprise-Anbieter ignorieren KMU“ | Quanos und Co. könnten jederzeit einen KMU-Tarif lancieren | Risiko |
 | „Schweiz als Startmarkt“ | Der Schweizer Markt ist für ein CHF-99-Abo zu klein (MARKET_SIZE). Die Schweizer MaschV-Revision ist noch offen. | **bestätigt als Problem** → DACH nötig |
